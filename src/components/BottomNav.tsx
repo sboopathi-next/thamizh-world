@@ -4,10 +4,10 @@ import { usePathname } from "next/navigation";
 
 const NAV_ITEMS = [
   { href: "/", label: "Home", icon: "🏠" },
-  { href: "/habits", label: "Habits", icon: "🌸" },
+  { href: "/habits", label: "Tasks", icon: "✅" },
   { href: "/study", label: "Study", icon: "📚" },
-  { href: "/fitness", label: "Fitness", icon: "💪" },
-  { href: "/books", label: "Books", icon: "📖" },
+  { href: "/syllabus", label: "Syllabus", icon: "🎯" },
+  { href: "/fitness", label: "Fitness", icon: "🚶‍♀️" },
   { href: "/calendar", label: "Cal", icon: "📅" },
   { href: "/achievements", label: "Awards", icon: "🏆" },
 ];
@@ -18,7 +18,6 @@ export default function BottomNav() {
 
   return (
     <>
-      {/* Spacer so page content isn't hidden behind the nav */}
       <div className="md:hidden h-20 flex-shrink-0" />
 
       <nav
@@ -66,7 +65,6 @@ export default function BottomNav() {
                   transition: "color 0.15s",
                 }}
               >
-                {/* Active indicator bar at top */}
                 {isActive && (
                   <div
                     style={{

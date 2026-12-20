@@ -6,12 +6,12 @@ import { LogOut } from "lucide-react";
 
 const NAV_ITEMS = [
   { href: "/", label: "Dashboard", icon: "🏠" },
-  { href: "/habits", label: "Habits", icon: "🌸" },
-  { href: "/study", label: "Study", icon: "📚" },
-  { href: "/fitness", label: "Fitness", icon: "💪" },
-  { href: "/books", label: "Books", icon: "📖" },
+  { href: "/habits", label: "Tasks", icon: "✅" },
+  { href: "/study", label: "Study Log", icon: "📚" },
+  { href: "/syllabus", label: "Syllabus", icon: "🎯" },
+  { href: "/fitness", label: "Fitness", icon: "🚶‍♀️" },
   { href: "/calendar", label: "Calendar", icon: "📅" },
-  { href: "/achievements", label: "Achievements", icon: "🏆" },
+  { href: "/achievements", label: "Awards", icon: "🏆" },
 ];
 
 export default function Sidebar() {
@@ -28,9 +28,14 @@ export default function Sidebar() {
     <aside className="w-64 glass hidden md:flex flex-col border-r p-6 shrink-0 z-20 sticky top-0 h-screen">
       <div className="flex items-center gap-3 mb-10">
         <div className="text-3xl">🌸</div>
-        <h1 className="text-xl font-bold bg-gradient-to-r from-primary to-purple-400 bg-clip-text text-transparent">
-          Thamizh World
-        </h1>
+        <div>
+          <h1 className="text-xl font-bold bg-gradient-to-r from-primary to-purple-400 bg-clip-text text-transparent">
+            Thamizh World
+          </h1>
+          <p className="text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">
+            IIT JAM BT 2027
+          </p>
+        </div>
       </div>
 
       <nav className="flex flex-col gap-1 flex-1">
@@ -63,7 +68,7 @@ export default function Sidebar() {
             <AvatarFallback>TH</AvatarFallback>
           </Avatar>
           <p className="font-semibold text-sm">Thamizh</p>
-          <p className="text-xs text-muted-foreground mt-0.5">Scholar in Progress 🌸</p>
+          <p className="text-xs text-muted-foreground mt-0.5">IIT JAM BT 2027 🌸</p>
         </div>
 
         <button

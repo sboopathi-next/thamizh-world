@@ -30,6 +30,18 @@ export function getTodayQuote(): string {
   return QUOTES[dayOfYear % QUOTES.length];
 }
 
+// Always compute YYYY-MM-DD in Asia/Kolkata (IST) so 4:30 AM logs stay on today's date
 export function getTodayString(): string {
-  return new Date().toISOString().split("T")[0];
+  return new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Asia/Kolkata",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).format(new Date());
+}
+
+export function formatDateDDMMYYYY(isoDate: string): string {
+  const parts = isoDate.split("-");
+  if (parts.length !== 3) return isoDate;
+  return `${parts[2]}-${parts[1]}-${parts[0]}`;
 }
